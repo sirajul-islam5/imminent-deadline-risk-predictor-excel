@@ -12,9 +12,9 @@ The dataset simulates 124 real-world tasks across software development, IT opera
 
 ---
 
-## Imminent Deadline Risk Predictor Preview
+## Predictor Preview
 
-![Predictor Preview](risk-predictor-preview.jpg)
+![Predictor Preview](Image/Predictor_Screenshot.png)
 
 ---
 
@@ -97,14 +97,6 @@ The tool compares how much work is left against how much time is left. If the re
 3. Add a new task row with Tasks Completed, Total Tasks, and Days Left   
 4. The % Work Remaining, Risk %, and Risk Level columns will calculate and color-code automatically   
 5. Use the summary cells at the top to get an instant portfolio-wide risk overview   
-
----
-
-## Author
-
-**Md. Sirajul Islam**   
-- [linkedin.com/in/md-sirajul-islam57](https://linkedin.com/in/md-sirajul-islam57)   
-- [github.com/sirajul-islam5](https://github.com/sirajul-islam5)   
 
 ---
 
