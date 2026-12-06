@@ -14,7 +14,7 @@ The dataset simulates 124 real-world tasks across software development, IT opera
 
 ## Predictor Preview
 
-![Predictor Preview](Image/Predictor_Screenshot.png)
+![Predictor Preview](Image/Predictor_Preview.png)
 
 ---
 
